@@ -1,0 +1,95 @@
+/* FullCalendar Dark Theme for Grana.AI */
+.grana-calendar {
+  --fc-border-color: rgba(0, 232, 122, 0.08);
+  --fc-button-bg-color: transparent;
+  --fc-button-border-color: rgba(0, 232, 122, 0.12);
+  --fc-button-text-color: #9ca3af;
+  --fc-button-hover-bg-color: rgba(0, 232, 122, 0.1);
+  --fc-button-hover-border-color: rgba(0, 232, 122, 0.3);
+  --fc-button-active-bg-color: rgba(0, 232, 122, 0.2);
+  --fc-button-active-border-color: #00e87a;
+  --fc-today-bg-color: rgba(0, 232, 122, 0.05);
+  --fc-neutral-bg-color: #111810;
+  --fc-page-bg-color: transparent;
+  --fc-list-event-hover-bg-color: rgba(0, 232, 122, 0.05);
+  --fc-highlight-color: rgba(0, 232, 122, 0.1);
+  --fc-non-business-color: rgba(0, 0, 0, 0.15);
+  --fc-now-indicator-color: #00e87a;
+}
+
+.grana-calendar .fc-toolbar-title {
+  font-family: var(--font-syne), sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #fff;
+}
+
+.grana-calendar .fc-col-header-cell-cushion,
+.grana-calendar .fc-daygrid-day-number,
+.grana-calendar .fc-list-day-text,
+.grana-calendar .fc-list-day-side-text {
+  color: #9ca3af;
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+
+.grana-calendar .fc-daygrid-day-number {
+  color: #d1d5db;
+}
+
+.grana-calendar .fc-day-today .fc-daygrid-day-number {
+  color: #00e87a;
+  font-weight: 700;
+}
+
+.grana-calendar .fc-event {
+  border-radius: 4px;
+  font-size: 0.7rem;
+  padding: 1px 4px;
+  cursor: pointer;
+}
+
+.grana-calendar .fc-event-title {
+  font-weight: 500;
+}
+
+.grana-calendar .fc-button {
+  font-size: 0.75rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+
+.grana-calendar .fc-button-active {
+  color: #00e87a !important;
+}
+
+.grana-calendar .fc-timegrid-slot-label {
+  color: #6b7280;
+  font-size: 0.7rem;
+}
+
+.grana-calendar .fc-scrollgrid {
+  border: none;
+}
+
+.grana-calendar .fc-theme-standard td,
+.grana-calendar .fc-theme-standard th {
+  border-color: rgba(0, 232, 122, 0.08);
+}
+
+.grana-calendar .fc-daygrid-more-link {
+  color: #00e87a;
+  font-size: 0.7rem;
+}
+
+.grana-calendar .fc-popover {
+  background: #111810;
+  border-color: rgba(0, 232, 122, 0.12);
+  border-radius: 0.75rem;
+}
+
+.grana-calendar .fc-popover-header {
+  background: transparent;
+  color: #fff;
+}
